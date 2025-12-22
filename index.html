@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechSolutions - IT Company | Neomorph IT Services</title>
+    <meta
+      name="description"
+      content="TechSolutions provides professional IT services including software development, cloud solutions, and cybersecurity with cutting-edge neomorphic design."
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation with Dropdown -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <h2>Tech<span>Solutions</span></h2>
+        </div>
+        <ul class="nav-menu">
+          <li class="nav-item dropdown">
+            <a href="#home" class="nav-link dropdown-toggle"
+              >Home <i class="fas fa-chevron-down"></i
+            ></a>
+            <div class="dropdown-menu">
+              <a href="#hero">Hero Section</a>
+              <a href="#features">Features</a>
+              <a href="#testimonials">Testimonials</a>
+            </div>
+          </li>
+          <li class="nav-item dropdown">
+            <a href="#services" class="nav-link dropdown-toggle"
+              >Services <i class="fas fa-chevron-down"></i
+            ></a>
+            <div class="dropdown-menu">
+              <a href="#software">Software Dev</a>
+              <a href="#cloud">Cloud Solutions</a>
+              <a href="#security">Cybersecurity</a>
+              <a href="#mobile">Mobile Apps</a>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a href="#about" class="nav-link">About</a>
+          </li>
+          <li class="nav-item">
+            <a href="#portfolio" class="nav-link">Portfolio</a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link nav-cta">Get Started</a>
+          </li>
+        </ul>
+        <div class="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section with Slider -->
+    <section id="home" class="hero">
+      <div class="hero-slider">
+        <div class="slide active">
+          <div class="hero-container">
+            <div class="hero-content">
+              <h1 class="hero-title glow-text">
+                Transform Your Business with
+                <span>Neomorphic IT Solutions</span>
+              </h1>
+              <p class="hero-description">
+                Experience the future of technology with our cutting-edge
+                neomorphic design and innovative solutions.
+              </p>
+              <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary neon-glow"
+                  >Get Free Consultation</a
+                >
+                <a href="#services" class="btn btn-secondary">Our Services</a>
+              </div>
+              <div class="hero-stats">
+                <div class="stat-item neomorph">
+                  <h3 class="counter" data-target="500">0</h3>
+                  <p>Happy Clients</p>
+                </div>
+                <div class="stat-item neomorph">
+                  <h3 class="counter" data-target="1000">0</h3>
+                  <p>Projects</p>
+                </div>
+                <div class="stat-item neomorph">
+                  <h3 class="counter" data-target="10">0</h3>
+                  <p>Years Exp.</p>
+                </div>
+              </div>
+            </div>
+            <div class="hero-image">
+              <div class="hero-visual neomorph floating">
+                <i class="fas fa-laptop-code"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="hero-container">
+            <div class="hero-content">
+              <h1 class="hero-title glow-text">
+                Cloud-Native <span>Development</span>
+              </h1>
+              <p class="hero-description">
+                Build scalable, resilient applications with our cloud-first
+                approach and modern architecture patterns.
+              </p>
+              <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary neon-glow"
+                  >Start Cloud Journey</a
+                >
+                <a href="#portfolio" class="btn btn-secondary">View Projects</a>
+              </div>
+            </div>
+            <div class="hero-image">
+              <div class="hero-visual neomorph floating">
+                <i class="fas fa-cloud"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="hero-container">
+            <div class="hero-content">
+              <h1 class="hero-title glow-text">
+                AI-Powered <span>Solutions</span>
+              </h1>
+              <p class="hero-description">
+                Harness the power of artificial intelligence to automate
+                processes and gain valuable insights.
+              </p>
+              <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary neon-glow"
+                  >Explore AI Solutions</a
+                >
+                <a href="#services" class="btn btn-secondary">Learn More</a>
+              </div>
+            </div>
+            <div class="hero-image">
+              <div class="hero-visual neomorph floating">
+                <i class="fas fa-brain"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slider-dots">
+        <span class="dot active" data-slide="0"></span>
+        <span class="dot" data-slide="1"></span>
+        <span class="dot" data-slide="2"></span>
+      </div>
+    </section>
+
+    <!-- Services Section with Tabs -->
+    <section id="services" class="services">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our <span class="glow-text">Services</span></h2>
+          <p>Comprehensive IT solutions with neomorphic design</p>
+        </div>
+
+        <!-- Service Tabs -->
+        <div class="service-tabs">
+          <div class="tab-buttons">
+            <button class="tab-btn active" data-tab="development">
+              Development
+            </button>
+            <button class="tab-btn" data-tab="cloud">Cloud</button>
+            <button class="tab-btn" data-tab="security">Security</button>
+            <button class="tab-btn" data-tab="consulting">Consulting</button>
+          </div>
+
+          <div class="tab-content">
+            <div class="tab-pane active" id="development">
+              <div class="services-grid">
+                <div class="service-card neomorph">
+                  <div class="service-icon glow-icon">
+                    <i class="fas fa-code"></i>
+                  </div>
+                  <h3>Web Development</h3>
+                  <p>Modern web apps with neomorphic design patterns</p>
+                  <a href="#contact" class="service-link"
+                    >Start Project <i class="fas fa-arrow-right"></i
+                  ></a>
+                </div>
+                <div class="service-card neomorph">
+                  <div class="service-icon glow-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                  </div>
+                  <h3>Mobile Apps</h3>
+                  <p>Cross-platform mobile solutions</p>
+                  <a href="#contact" class="service-link"
+                    >Start Project <i class="fas fa-arrow-right"></i
+                  ></a>
+                </div>
+                <div class="service-card neomorph">
+                  <div class="service-icon glow-icon">
+                    <i class="fas fa-database"></i>
+                  </div>
+                  <h3>Backend Solutions</h3>
+                  <p>Scalable API and database architecture</p>
+                  <a href="#contact" class="service-link"
+                    >Start Project <i class="fas fa-arrow-right"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-pane" id="cloud">
+              <div class="services-grid">
+                <div class="service-card neomorph">
+                  <div class="service-icon glow-icon">
+                    <i class="fas fa-cloud-upload-alt"></i>
+                  </div>
+                  <h3>Cloud Migration</h3>
+                  <p>Seamless migration to cloud platforms</p>
+                  <a href="#contact" class="service-link"
+                    >Start Migration <i class="fas fa-arrow-right"></i
+                  ></a>
+                </div>
+                <div class="service-card neomorph">
+                  <div class="service-icon glow-icon">
+                    <i class="fas fa-server"></i>
+                  </div>
+                  <h3>Cloud Infrastructure</h3>
+                  <p>Optimized cloud architecture design</p>
+                  <a href="#contact" class="service-link"
+                    >Get Quote <i class="fas fa-arrow-right"></i
+                  ></a>
+                </div>
+                <div class="service-card neomorph">
+                  <div class="service-icon glow-icon">
+                    <i class="fas fa-shield-alt"></i>
+                  </div>
+                  <h3>Cloud Security</h3>
+                  <p>Advanced cloud security solutions</p>
+                  <a href="#contact" class="service-link"
+                    >Secure Now <i class="fas fa-arrow-right"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-pane" id="security">
+              <div class="services-grid">
+                <div class="service-card neomorph">
+                  <div class="service-icon glow-icon">
+                    <i class="fas fa-lock"></i>
+                  </div>
+                  <h3>Cybersecurity</h3>
+                  <p>Comprehensive security assessments</p>
+                  <a href="#contact" class="service-link"
+                    >Audit Now <i class="fas fa-arrow-right"></i
+                  ></a>
+                </div>
+                <div class="service-card neomorph">
+                  <div class="service-icon glow-icon">
+                    <i class="fas fa-user-shield"></i>
+                  </div>
+                  <h3>Penetration Testing</h3>
+                  <p>Advanced vulnerability testing</p>
+                  <a href="#contact" class="service-link"
+                    >Test Security <i class="fas fa-arrow-right"></i
+                  ></a>
+                </div>
+                <div class="service-card neomorph">
+                  <div class="service-icon glow-icon">
+                    <i class="fas fa-certificate"></i>
+                  </div>
+                  <h3>Compliance</h3>
+                  <p>Industry compliance solutions</p>
+                  <a href="#contact" class="service-link"
+                    >Get Compliant <i class="fas fa-arrow-right"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-pane" id="consulting">
+              <div class="services-grid">
+                <div class="service-card neomorph">
+                  <div class="service-icon glow-icon">
+                    <i class="fas fa-lightbulb"></i>
+                  </div>
+                  <h3>IT Strategy</h3>
+                  <p>Strategic technology planning</p>
+                  <a href="#contact" class="service-link"
+                    >Plan Strategy <i class="fas fa-arrow-right"></i
+                  ></a>
+                </div>
+                <div class="service-card neomorph">
+                  <div class="service-icon glow-icon">
+                    <i class="fas fa-chart-line"></i>
+                  </div>
+                  <h3>Digital Transformation</h3>
+                  <p>Complete digital overhaul solutions</p>
+                  <a href="#contact" class="service-link"
+                    >Transform <i class="fas fa-arrow-right"></i
+                  ></a>
+                </div>
+                <div class="service-card neomorph">
+                  <div class="service-icon glow-icon">
+                    <i class="fas fa-users"></i>
+                  </div>
+                  <h3>Team Training</h3>
+                  <p>Professional IT training programs</p>
+                  <a href="#contact" class="service-link"
+                    >Train Team <i class="fas fa-arrow-right"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section with Accordions -->
+    <section id="features" class="features">
+      <div class="container">
+        <div class="section-header">
+          <h2>Why Choose <span class="glow-text">TechSolutions</span></h2>
+          <p>Advanced features with neomorphic excellence</p>
+        </div>
+
+        <div class="features-content">
+          <div class="features-left">
+            <div class="accordion">
+              <div class="accordion-item">
+                <button class="accordion-header active">
+                  <span>Expert Team</span>
+                  <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="accordion-content active">
+                  <p>
+                    Our team consists of senior developers, architects, and
+                    consultants with 10+ years of experience in enterprise
+                    solutions.
+                  </p>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-header">
+                  <span>Cutting-Edge Technology</span>
+                  <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="accordion-content">
+                  <p>
+                    We leverage the latest technologies including AI/ML,
+                    blockchain, IoT, and quantum computing to deliver innovative
+                    solutions.
+                  </p>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-header">
+                  <span>24/7 Support</span>
+                  <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="accordion-content">
+                  <p>
+                    Round-the-clock technical support with guaranteed response
+                    times and dedicated account managers.
+                  </p>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-header">
+                  <span>Agile Methodology</span>
+                  <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="accordion-content">
+                  <p>
+                    Flexible development approach with continuous integration,
+                    delivery, and rapid iteration cycles.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="features-right">
+            <div class="feature-visual neomorph floating">
+              <div class="feature-icons">
+                <i class="fas fa-rocket"></i>
+                <i class="fas fa-shield-alt"></i>
+                <i class="fas fa-brain"></i>
+                <i class="fas fa-chart-line"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section with Filter -->
+    <section id="portfolio" class="portfolio">
+      <div class="container">
+        <div class="section-header">
+          <h2>Recent <span class="glow-text">Projects</span></h2>
+          <p>Explore our neomorphic portfolio</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="portfolio-filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="mobile">Mobile</button>
+          <button class="filter-btn" data-filter="cloud">Cloud</button>
+          <button class="filter-btn" data-filter="ai">AI/ML</button>
+        </div>
+
+        <div class="portfolio-grid">
+          <div class="portfolio-item neomorph" data-category="web">
+            <div class="portfolio-image">
+              <i class="fas fa-shopping-cart"></i>
+              <div class="portfolio-overlay">
+                <a href="#" class="portfolio-link"
+                  ><i class="fas fa-external-link-alt"></i
+                ></a>
+              </div>
+            </div>
+            <div class="portfolio-content">
+              <h3>E-Commerce Platform</h3>
+              <p>Modern e-commerce with neomorphic design</p>
+              <div class="portfolio-tech">
+                <span>React</span>
+                <span>Node.js</span>
+                <span>MongoDB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="portfolio-item neomorph" data-category="mobile">
+            <div class="portfolio-image">
+              <i class="fas fa-mobile"></i>
+              <div class="portfolio-overlay">
+                <a href="#" class="portfolio-link"
+                  ><i class="fas fa-external-link-alt"></i
+                ></a>
+              </div>
+            </div>
+            <div class="portfolio-content">
+              <h3>Banking App</h3>
+              <p>Secure mobile banking solution</p>
+              <div class="portfolio-tech">
+                <span>React Native</span>
+                <span>Firebase</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="portfolio-item neomorph" data-category="cloud">
+            <div class="portfolio-image">
+              <i class="fas fa-cloud"></i>
+              <div class="portfolio-overlay">
+                <a href="#" class="portfolio-link"
+                  ><i class="fas fa-external-link-alt"></i
+                ></a>
+              </div>
+            </div>
+            <div class="portfolio-content">
+              <h3>Cloud Migration</h3>
+              <p>Enterprise cloud transformation</p>
+              <div class="portfolio-tech">
+                <span>AWS</span>
+                <span>Kubernetes</span>
+                <span>Docker</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="portfolio-item neomorph" data-category="ai">
+            <div class="portfolio-image">
+              <i class="fas fa-brain"></i>
+              <div class="portfolio-overlay">
+                <a href="#" class="portfolio-link"
+                  ><i class="fas fa-external-link-alt"></i
+                ></a>
+              </div>
+            </div>
+            <div class="portfolio-content">
+              <h3>AI Analytics</h3>
+              <p>Predictive analytics platform</p>
+              <div class="portfolio-tech">
+                <span>Python</span>
+                <span>TensorFlow</span>
+                <span>Vue.js</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="portfolio-item neomorph" data-category="web">
+            <div class="portfolio-image">
+              <i class="fas fa-chart-line"></i>
+              <div class="portfolio-overlay">
+                <a href="#" class="portfolio-link"
+                  ><i class="fas fa-external-link-alt"></i
+                ></a>
+              </div>
+            </div>
+            <div class="portfolio-content">
+              <h3>Dashboard</h3>
+              <p>Real-time business intelligence</p>
+              <div class="portfolio-tech">
+                <span>D3.js</span>
+                <span>Python</span>
+                <span>PostgreSQL</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="portfolio-item neomorph" data-category="mobile">
+            <div class="portfolio-image">
+              <i class="fas fa-heartbeat"></i>
+              <div class="portfolio-overlay">
+                <a href="#" class="portfolio-link"
+                  ><i class="fas fa-external-link-alt"></i
+                ></a>
+              </div>
+            </div>
+            <div class="portfolio-content">
+              <h3>Health App</h3>
+              <p>Telemedicine health platform</p>
+              <div class="portfolio-tech">
+                <span>Flutter</span>
+                <span>GraphQL</span>
+                <span>AWS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Slider -->
+    <section id="testimonials" class="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <h2>Client <span class="glow-text">Testimonials</span></h2>
+          <p>What our clients say about us</p>
+        </div>
+
+        <div class="testimonials-slider">
+          <div class="testimonial-slide active">
+            <div class="testimonial-card neomorph">
+              <div class="testimonial-content">
+                <i class="fas fa-quote-left quote-icon"></i>
+                <p>
+                  TechSolutions transformed our business with their neomorphic
+                  design approach. The results exceeded our expectations!
+                </p>
+                <div class="testimonial-author">
+                  <div class="author-avatar neomorph">
+                    <i class="fas fa-user"></i>
+                  </div>
+                  <div class="author-info">
+                    <h4>Sarah Johnson</h4>
+                    <span>CEO, TechCorp</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-slide">
+            <div class="testimonial-card neomorph">
+              <div class="testimonial-content">
+                <i class="fas fa-quote-left quote-icon"></i>
+                <p>
+                  Their cloud migration services were seamless. Our
+                  infrastructure is now more scalable and cost-effective.
+                </p>
+                <div class="testimonial-author">
+                  <div class="author-avatar neomorph">
+                    <i class="fas fa-user"></i>
+                  </div>
+                  <div class="author-info">
+                    <h4>Michael Chen</h4>
+                    <span>CTO, DataFlow</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-slide">
+            <div class="testimonial-card neomorph">
+              <div class="testimonial-content">
+                <i class="fas fa-quote-left quote-icon"></i>
+                <p>
+                  Outstanding mobile app development! The user experience and
+                  design quality are exceptional.
+                </p>
+                <div class="testimonial-author">
+                  <div class="author-avatar neomorph">
+                    <i class="fas fa-user"></i>
+                  </div>
+                  <div class="author-info">
+                    <h4>Emily Rodriguez</h4>
+                    <span>Product Manager, AppWorks</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-dots">
+          <span class="dot active" data-testimonial="0"></span>
+          <span class="dot" data-testimonial="1"></span>
+          <span class="dot" data-testimonial="2"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section with CTA -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="section-header">
+          <h2>Get In <span class="glow-text">Touch</span></h2>
+          <p>Ready to transform your business with neomorphic solutions?</p>
+        </div>
+
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="contact-item neomorph">
+              <div class="contact-icon glow-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="contact-details">
+                <h4>Office Location</h4>
+                <p>123 Tech Street, Silicon Valley, CA 94025</p>
+              </div>
+            </div>
+            <div class="contact-item neomorph">
+              <div class="contact-icon glow-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div class="contact-details">
+                <h4>Phone</h4>
+                <p><a href="tel:+15551234567">+1 (555) 123-4567</a></p>
+              </div>
+            </div>
+            <div class="contact-item neomorph">
+              <div class="contact-icon glow-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-details">
+                <h4>Email</h4>
+                <p>
+                  <a href="mailto:info@techsolutions.com"
+                    >info@techsolutions.com</a
+                  >
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form neomorph">
+            <div class="form-row">
+              <div class="form-group">
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Your Name"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Your Email"
+                  required
+                />
+              </div>
+            </div>
+            <div class="form-group">
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="Subject"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <select id="service" name="service" required>
+                <option value="">Select a Service</option>
+                <option value="development">Web Development</option>
+                <option value="mobile">Mobile Development</option>
+                <option value="cloud">Cloud Solutions</option>
+                <option value="security">Cybersecurity</option>
+                <option value="consulting">IT Consulting</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Your Message"
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary neon-glow">
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+      <div class="container">
+        <div class="cta-content neomorph">
+          <h2>Ready to Transform Your Business?</h2>
+          <p>
+            Get a free consultation and discover how our neomorphic solutions
+            can elevate your business to the next level.
+          </p>
+          <div class="cta-buttons">
+            <a href="#contact" class="btn btn-primary neon-glow"
+              >Start Free Consultation</a
+            >
+            <a href="#portfolio" class="btn btn-secondary">View Our Work</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Tech<span>Solutions</span></h3>
+            <p>
+              Your trusted partner for neomorphic IT solutions and digital
+              transformation.
+            </p>
+            <div class="social-links">
+              <a href="#" class="social-link neomorph"
+                ><i class="fab fa-facebook"></i
+              ></a>
+              <a href="#" class="social-link neomorph"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a href="#" class="social-link neomorph"
+                ><i class="fab fa-linkedin"></i
+              ></a>
+              <a href="#" class="social-link neomorph"
+                ><i class="fab fa-github"></i
+              ></a>
+            </div>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#portfolio">Portfolio</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#services">Web Development</a></li>
+              <li><a href="#services">Mobile Apps</a></li>
+              <li><a href="#services">Cloud Solutions</a></li>
+              <li><a href="#services">Cybersecurity</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Newsletter</h4>
+            <p>
+              Subscribe for latest tech insights and neomorphic design trends.
+            </p>
+            <form class="newsletter-form neomorph">
+              <input type="email" placeholder="Your email" required />
+              <button type="submit"><i class="fas fa-paper-plane"></i></button>
+            </form>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2024 TechSolutions. All rights reserved. | Designed with
+            <i class="fas fa-heart"></i> using Neomorphic Design
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top neomorph" id="backToTop">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
